@@ -1,0 +1,150 @@
+.internships {
+  position: relative;
+  background-color: #111;
+  padding: 80px 20px;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* ✨ Glitter background effect */
+.internships::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 20% 20%, rgba(0, 170, 255, 0.15), transparent 40%),
+              radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1), transparent 40%),
+              linear-gradient(120deg, rgba(0, 170, 255, 0.07), rgba(255, 255, 255, 0.05));
+  animation: shimmerMove 8s linear infinite;
+  z-index: 0;
+  filter: blur(40px);
+  opacity: 0.6;
+}
+
+/* background animation movement */
+@keyframes shimmerMove {
+  0% {
+    transform: translate(-10%, -10%) scale(1);
+  }
+  50% {
+    transform: translate(10%, 10%) scale(1.1);
+  }
+  100% {
+    transform: translate(-10%, -10%) scale(1);
+  }
+}
+
+.internships h2 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 70px;
+  color: #00aaff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 1;
+}
+
+.internship-list {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  position: relative;
+  z-index: 1;
+}
+
+.internship-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1200px; /* Increased width */
+  margin: 0 auto;
+  transition: transform 0.4s ease-in-out;
+}
+
+.internship-card:hover {
+  transform: scale(1.02);
+}
+
+/* Image styling */
+.internship-image img {
+  width: 500px; /* Increased width */
+  height: 320px; /* Slightly increased height */
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  transition: transform 0.8s ease, opacity 0.8s ease;
+  z-index: 2;
+}
+
+.internship-image img:hover {
+  transform: scale(1.08);
+  opacity: 0.95;
+}
+
+/* Text box styling */
+.internship-text {
+  max-width: 650px; /* Wider box */
+  background-color: rgba(20, 20, 20, 0.9);
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  position: relative;
+  z-index: 2;
+}
+
+.internship-text h3 {
+  font-size: 26px;
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+.internship-text h4 {
+  font-size: 20px;
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
+.internship-text p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #eee;
+  text-align: left; /* Always left-aligned */
+}
+
+/* Layout alternation */
+.internship-card.left .internship-image {
+  order: 1;
+}
+.internship-card.left .internship-text {
+  order: 2;
+}
+
+.internship-card.right .internship-image {
+  order: 2;
+}
+.internship-card.right .internship-text {
+  order: 1;
+  text-align: left; /* Keep text left-aligned */
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .internship-card {
+    flex-direction: column;
+    gap: 40px; /* Reduced gap for mobile */
+  }
+
+  .internship-text {
+    max-width: 100%; /* Take full width */
+    text-align: left; /* Keep left-aligned */
+  }
+
+  .internship-image img {
+    width: 100%; /* Take full width */
+    height: auto; 
+  }
+}

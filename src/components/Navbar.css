@@ -1,0 +1,69 @@
+/* Navbar container */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #111;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 100;
+  gap: 20px; /* space between logo and links */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+/* Logo styling */
+.logo {
+  font-size: 24px;
+  color: #00aaff;
+  font-weight: bold;
+}
+
+/* Nav links container */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 10px; /* space between buttons */
+  margin: 0;
+  padding: 0;
+}
+
+/* All links look like buttons */
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 15px;
+  border: 1px solid #00aaff;
+  border-radius: 5px;
+  background-color: #111;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  color: #111;
+  background-color: #00aaff;
+  border-color: #00aaff;
+}
+
+/* Experience button can have same style */
+.experience-btn {
+  font-weight: bold;
+}
+
+/* Responsive: wrap links on small screens */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 5px;
+  }
+  .nav-links a {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+}

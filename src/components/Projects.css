@@ -1,0 +1,58 @@
+.projects {
+  padding: 60px 20px;
+  background-color: #111; /* changed from light gray to black */
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #fff; /* change text color to white for contrast */
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.project-card {
+  background-color: #1a1a1a; /* dark card background for contrast */
+  padding: 25px 30px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+.project-card h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #00aaff; /* bright blue for headings */
+}
+
+.project-card p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #fff; /* white text */
+}
+
+.github-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff; /* white icon/link */
+  background-color: #0073b1; /* LinkedIn blue style */
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.github-link:hover {
+  background-color: #00aaff;
+}
